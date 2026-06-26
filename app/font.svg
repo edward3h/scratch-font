@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="text/ecmascript" contentStyleType="text/css" height="16" preserveAspectRatio="xMidYMid meet" version="1.0" width="12" zoomAndPan="magnify">
+<defs>
+<font horiz-adv-x="1435" id="abc"><font-face alphabetic="0" ascent="2389" descent="-682" font-family="Pixel" panose-1="0 0 4 0 0 0 0 0 0 0" units-per-em="2048"/>
+<missing-glyph d="M981 50L525 663L69 50H981ZM50 69L505 682L50 1296V69ZM1000 69V1296L544 682L1000 69ZM525 701L981 1315H69L525 701ZM0 0V1365H1050V0H0Z" horiz-adv-x="1391"/>
+<glyph d="M341 0V341H682V0H341ZM1024 0V341H1365V0H1024ZM0 341V1024H341V341H0ZM682 341V1024H1024V341H682ZM341 1024V1365H682V1024H341Z" glyph-name="null" horiz-adv-x="1706" unicode="a"/>
+</font>
+</defs>
+<text dominant-baseline="auto" fill="#000000" font-family="Pixel" font-size="16" x="0" y="8"><tspan>a</tspan></text><line stroke="red" stroke-width="0.3" x1="0" x2="12" y1="8" y2="8"/></svg>

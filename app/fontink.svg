@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   contentScriptType="text/ecmascript"
+   contentStyleType="text/css"
+   height="100%"
+   preserveAspectRatio="xMidYMid meet"
+   version="1.0"
+   width="100%"
+   zoomAndPan="magnify"
+   id="svg15"
+   sodipodi:docname="fontink.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview17"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="1.5733333"
+     inkscape:cx="150"
+     inkscape:cy="75"
+     inkscape:window-width="2186"
+     inkscape:window-height="1434"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg15" />
+  <defs
+     id="defs9">
+    <font
+       horiz-adv-x="1435"
+       id="abc">
+      <font-face
+         alphabetic="0"
+         ascent="2389"
+         descent="-682"
+         font-family="Pixel"
+         panose-1="0 0 4 0 0 0 0 0 0 0"
+         units-per-em="2048"
+         id="font-face2" />
+      <missing-glyph
+         d="M981 50L525 663L69 50H981ZM50 69L505 682L50 1296V69ZM1000 69V1296L544 682L1000 69ZM525 701L981 1315H69L525 701ZM0 0V1365H1050V0H0Z"
+         horiz-adv-x="1391"
+         id="missing-glyph4" />
+      <glyph
+         d="M341 0V341H682V0H341ZM1024 0V341H1365V0H1024ZM0 341V1024H341V341H0ZM682 341V1024H1024V341H682ZM341 1024V1365H682V1024H341Z"
+         glyph-name="null"
+         horiz-adv-x="1706"
+         unicode="a"
+         id="glyph6" />
+    </font>
+  </defs>
+  <text
+     dominant-baseline="hanging"
+     fill="#000000"
+     font-family="Pixel"
+     font-size="16"
+     id="text13"><tspan
+       id="tspan11">a</tspan></text>
+</svg>

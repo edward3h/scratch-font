@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.avaje/avaje-jsonb-generator/1.5/f63a215127d0379f9c649e9bca1fd2e3854e3772/avaje-jsonb-generator-1.5.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.soabase.record-builder/record-builder-processor/37/e2d7353fc3b8ec24f8eb08bfcf7e3b5244f47a03/record-builder-processor-37.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.avaje/avaje-jsonb/1.5/9fe7015a8002f919c372e0eebb923fca58324409/avaje-jsonb-1.5.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.squareup/javapoet/1.12.1/e0e49f502697522ef047470b117ff81edc9f9a07/javapoet-1.12.1.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.soabase.record-builder/record-builder-core/37/d2ae0c40ee4c9115e0c8b33478118b5b0b4d27f7/record-builder-core-37.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.avaje/avaje-jsonb-inject-plugin/1.5/93a53935c591631aa7a8d05e76589dd89070c5a6/avaje-jsonb-inject-plugin-1.5.jar" />
+        </processorPath>
+        <module name="scratch-font.app.main" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel target="20" />
+  </component>
+</project>
